@@ -1,0 +1,230 @@
+{
+  "Images": [
+    {
+      "Name": "i0",
+      "Description": "",
+      "Path": "images/R150127-11N",
+      "Width": 28624,
+      "Height": 16101,
+      "MaxLevel": 5
+    }
+  ],
+  "Header": "",
+  "Rotation": 0,
+  "Layout": {
+    "Grid": [
+      [
+        "i0"
+      ]
+    ]
+  },
+  "Stories": [
+  {
+    "Name": "",
+    "Description": "",
+    "Waypoints": [
+      {
+        "Name": "Overview",
+        "Description": "",
+        "Arrows": [],
+        "Overlays": [],
+        "Group": "Overview",
+        "Masks": [],
+        "ActiveMasks": [],
+        "Zoom": 1,
+        "Pan": [
+          0.5,
+          0.5
+        ],
+        "Lensing": {
+          "Group": "H&E",
+          "Rad": 150
+        }
+      }
+    ]
+  }
+  ],
+  "Channels": [
+    {
+      "Rendered": false,
+      "Name": "Hoechst",
+      "Path": "Hoechst_0__Hoechst"
+    },
+    {
+      "Rendered": false,
+      "Name": "AF1",
+      "Path": "AF1_1__AF1"
+    },
+    {
+      "Rendered": false,
+      "Name": "SPP1",
+      "Path": "SPP1_2__SPP1"
+    },
+    {
+      "Rendered": false,
+      "Name": "SMA",
+      "Path": "SMA_10__SMA"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD44v9",
+      "Path": "CD44v9_7__CD44v9"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD8a",
+      "Path": "CD8a_8__CD8a"
+    },
+    {
+      "Rendered": false,
+      "Name": "PD-L1",
+      "Path": "PD-L1_16__PD-L1"
+    },
+    {
+      "Rendered": false,
+      "Name": "SOX10",
+      "Path": "SOX10_17__SOX10"
+    },
+    {
+      "Rendered": false,
+      "Name": "VIMENTIN",
+      "Path": "VIMENTIN_19__VIMENTIN"
+    },
+    {
+      "Rendered": false,
+      "Name": "PAN-CK",
+      "Path": "PAN-CK_18__PAN-CK"
+    },
+    {
+      "Rendered": false,
+      "Name": "Ki67",
+      "Path": "Ki67_3__Ki67"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD163",
+      "Path": "CD163_15__CD163"
+    },
+    {
+      "Rendered": false,
+      "Name": "Granzyme B",
+      "Path": "Granzyme-B_9__Granzyme-B"
+    },
+    {
+      "Rendered": false,
+      "Name": "GFAP",
+      "Path": "GFAP_4__GFAP"
+    },
+    {
+      "Rendered": false,
+      "Name": "MIST1",
+      "Path": "MIST1_11__MIST1"
+    },
+    {
+      "Rendered": false,
+      "Name": "FAP",
+      "Path": "FAP_12__FAP"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD11b",
+      "Path": "CD11b_13__CD11b"
+    },
+    {
+      "Rendered": false,
+      "Name": "TREM 2",
+      "Path": "TREM-2_14__TREM-2"
+    },
+    {
+        "Rendered": true,
+        "Name": "H&E",
+        "Path": "HE-0_0__HE"
+    }
+  ],
+  "Masks": [],
+  "Groups": [
+    {
+      "Name": "Overview",
+      "Colors": [
+        "0000ff",
+        "ff0000",
+        "ffffff",
+        "00ffff",
+        "a800ff",
+        "ffff00",
+        "f5b907",
+        "ffffff",
+        "ff0000",
+        "00ff00",
+        "0a9728",
+        "ffb07c",
+        "ff00ff",
+        "2d6968",
+        "ff0093",
+        "0090ff",
+        "78771b",
+        "f4cc80"
+      ],
+      "Channels": [
+        "Hoechst",
+        "AF1",
+        "SPP1",
+        "SMA",
+        "CD44v9",
+        "CD8a",
+        "PD-L1",
+        "SOX10",
+        "VIMENTIN",
+        "PAN-CK",
+        "Ki67",
+        "CD163",
+        "Granzyme B",
+        "GFAP",
+        "MIST1",
+        "FAP",
+        "CD11b",
+        "TREM 2"
+      ],
+      "Descriptions": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+        "Name":"H&E",
+        "Colors": [
+            "000000"
+        ],
+        "Channels": [
+            "H&E"
+        ],
+        "Descriptions": [
+            ""
+        ]
+      }
+  ],
+  "PixelsPerMicron": 3.0769230769230766,
+  "FirstViewport": {
+    "Zoom": 0.5625,
+    "Pan": [
+      0.8888888888888888,
+      0.5
+    ]
+  }
+}
