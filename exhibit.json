@@ -3,7 +3,7 @@
     {
       "Name": "i0",
       "Description": "",
-      "Path": "images/R150127-11N",
+      "Path": "https://somminervastories.s3.us-east-005.backblazeb2.com/R150127-11N/images/",
       "Width": 28624,
       "Height": 16101,
       "MaxLevel": 5
@@ -227,4 +227,5 @@
       0.5
     ]
   }
+
 }
